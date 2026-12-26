@@ -68,7 +68,7 @@ Workshop material for practical data analysis with Python and pandas. See the [P
 - [Decentralized Health Monitoring with IoT](https://www.researchgate.net/publication/393937289_Decentralized_Health_Monitoring_with_IOT) — coauthor, 2025.
 - [E-Raksha: Real-Time Women’s Safety System with Smart Location Tracking and Threat Identification](https://www.researchgate.net/publication/394886174_E-Raksha_Real-Time_Women%27s_Safety_System_with_Smart_Location_Tracking_and_Threat_Identification) — coauthor.
 
-More research: [ResearchGate profile](https://www.researchgate.net/profile/Abhijeet-Mote) · [Denoising of Speech Signal Using Deep Learning](https://www.researchgate.net/publication/388044554_Denoising_of_Speech_Signal_using_Deep_Learning) (research record; authorship to be confirmed).
+More research: [ResearchGate profile](https://www.researchgate.net/profile/Abhijeet-Mote).
 
 
 - **Research interests:** Dependency analysis, anomaly detection, scalable data processing, intelligent document workflows, and trustworthy AI.
@@ -92,6 +92,8 @@ These are published applications; their current grant status has not been verifi
 - **2026:** Recipient of the [PSF Community Service Award](https://pyfound.blogspot.com/2026/10/announcing-psf-community-service-award.html); see also the [PSF board resolution](https://www.python.org/psf/records/board/minutes/2026-09-09/).
 - **2019–2022:** Founder and organizer of [Python Penang](https://pyfound.blogspot.com/2026/10/announcing-psf-community-service-award.html).
 - **Research and professional service:** Listed on the [CAKE Review Committee](https://www.cake.ac.uk/about/reviewers/) and as an [SCRS Fellow awardee](https://cpanel.scrs.in/scrs-fellow/1231).
+- **Django Software Foundation:** [Individual member](https://www.djangoproject.com/foundation/individual-members/).
+- **Institutional engagement:** Advisory committee participation and syllabus design.
 - **PSF Diversity & Inclusion Workgroup member:** Contributing to a more welcoming Python community; listed among the [workgroup members](https://diversity.python.org/members.html).
 - **Mentoring and teaching:** Mentor students, researchers, faculty, developers, and community groups in India, Malaysia, and the United States through Python training, workshops, and technical guidance. My mentoring has also included NASA Space Apps. The [PSF Community Service Award announcement](https://pyfound.blogspot.com/2026/10/announcing-psf-community-service-award.html) describes my Python education and community work.
 - Speaker and workshop contributor at Python community events, including [PyCon Italy](https://us.pycon.org/2026/about/keynote-speakers/) and the [PyCon X session listing](https://gist.github.com/leriomaggio/3eeb14c21ba84f606e52283003dfb2c0).
